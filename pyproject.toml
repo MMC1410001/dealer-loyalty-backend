@@ -1,0 +1,73 @@
+[project]
+name = "acme-paints-be"
+version = "0.0.0"
+description = "Acme Paints product assistant backend"
+requires-python = ">=3.10"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+src = ["backend"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "F",   # pyflakes
+    "I",   # isort
+    "UP",  # pyupgrade
+    "B",   # flake8-bugbear (common footguns)
+]
+ignore = [
+    "E501",  # line length (handled by formatter preference)
+]
+
+[tool.ruff.lint.per-file-ignores]
+"backend/scripts/**" = ["E402", "F841"]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["."]
+
+[tool.coverage.run]
+# Policy: whole-tree coverage for `backend/` is dominated by composer/router/agent/RAG (>10k stmts).
+# CI enforces ≥80% on **security-critical and shared infrastructure** primitives (JWT, models,
+# middleware entry, routing lexicon, session state container, regex guards). Larger surfaces keep
+# their own suites + Sonar "new code" focus; broaden this list deliberately when adding tests.
+source = [
+    "backend/security",
+    "backend/models",
+    "backend/middleware/api_jwt.py",
+    "backend/app/router_lexicon.py",
+    "backend/app/memory.py",
+    "backend/src/util/regex_safe.py",
+]
+branch = true
+omit = [
+    "backend/tests/*",
+    "*/__pycache__/*",
+]
+
+[tool.coverage.report]
+skip_empty = true
+show_missing = true
+# Do not gate full `backend/` here: `pytest --cov=backend` is ~30%; Sonar uses full XML for sane UI.
+# Enforce ≥80% on security-critical modules locally / VAPT prep: ci/run_security_checks.{sh,ps1}.
+fail_under = 0
+
+[tool.bandit]
+# Substring match on file paths: include both separators so excludes work on Windows CI runners and dev machines.
+exclude_dirs = [
+    "backend/tests",
+    "backend\\tests",
+    "backend/data",
+    "backend\\data",
+    "backend/scripts",
+    "backend\\scripts",
+    ".venv",
+    "venv",
+]
+# CI SAST: skip patterns that are common in defensive parsing / tests / non-crypto UX randomness.
+# B608: only remaining hit is parameterized IN (?,?,…) built from fixed INTERNAL_COMPARISON_DATASETS in json_store
+# (Bandit cannot prove safety; query uses bound parameters only). Review any new execute() string builds in PRs.
+# (VAPT still reviews; Sonar complements this job.)
+skips = ["B101", "B110", "B112", "B311", "B608"]

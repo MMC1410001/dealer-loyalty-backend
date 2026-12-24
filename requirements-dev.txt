@@ -1,0 +1,12 @@
+# Dev / CI: Sonar coverage + VAPT-oriented SAST & dependency checks
+# Install: pip install -r requirements-dev.txt
+# (after: pip install -r backend/requirements.txt)
+
+# CI / local venv: avoid known CVEs on embedded tooling (pip-audit often flags these)
+pip>=25.3
+setuptools>=78.1.1
+pygments>=2.20.0
+
+pytest-cov>=4.1.0
+bandit[toml]>=1.7.9
+pip-audit>=2.7.0

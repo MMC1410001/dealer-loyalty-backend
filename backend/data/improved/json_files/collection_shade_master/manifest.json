@@ -1,0 +1,535 @@
+{
+  "doc_id": "collection_shade_master",
+  "doc_meta": {
+    "purpose": "Collection Shade Master — direct Acme/Acme shades and Color Craft matchable shades.",
+    "doc_type": "collection_shade_master",
+    "layout": "products",
+    "source_file": "Collection Shade Master.xlsx",
+    "row_count": 749540,
+    "product_count": 87
+  },
+  "products": [
+    {
+      "product_code": "100200",
+      "product_name": "One Pure Elegance 200 ML",
+      "row_count": 7425,
+      "shard": "products/100200.json"
+    },
+    {
+      "product_code": "100500",
+      "product_name": "Calista Sparkle Gloss 500 ML",
+      "row_count": 7007,
+      "shard": "products/100500.json"
+    },
+    {
+      "product_code": "200200",
+      "product_name": "One Pure Elegance Shine 200 ML",
+      "row_count": 7277,
+      "shard": "products/200200.json"
+    },
+    {
+      "product_code": "200500",
+      "product_name": "Style Cover Max 500 ML",
+      "row_count": 778,
+      "shard": "products/200500.json"
+    },
+    {
+      "product_code": "300200",
+      "product_name": "One Pure Elegance Matte 200 ML",
+      "row_count": 6815,
+      "shard": "products/300200.json"
+    },
+    {
+      "product_code": "300500",
+      "product_name": "Allwood PU Color Metallic 500 ML",
+      "row_count": 89,
+      "shard": "products/300500.json"
+    },
+    {
+      "product_code": "400200",
+      "product_name": "One True Look 200 ML",
+      "row_count": 7453,
+      "shard": "products/400200.json"
+    },
+    {
+      "product_code": "500200",
+      "product_name": "One Dream Effects 200 ML",
+      "row_count": 148,
+      "shard": "products/500200.json"
+    },
+    {
+      "product_code": "600200",
+      "product_name": "One Dream Effects Metallic 200 ML",
+      "row_count": 42,
+      "shard": "products/600200.json"
+    },
+    {
+      "product_code": "700200",
+      "product_name": "One Pure Legend 200 ML",
+      "row_count": 7380,
+      "shard": "products/700200.json"
+    },
+    {
+      "product_code": "800100",
+      "product_name": "One Inspire Clear Coat Matt",
+      "row_count": 112,
+      "shard": "products/800100.json"
+    },
+    {
+      "product_code": "800200",
+      "product_name": "One Pure Elegance Soft 200 ML",
+      "row_count": 7424,
+      "shard": "products/800200.json"
+    },
+    {
+      "product_code": "910020",
+      "product_name": "Prime D20 Acrylic Distemper",
+      "row_count": 8917,
+      "shard": "products/910020.json"
+    },
+    {
+      "product_code": "910030",
+      "product_name": "Prime I30 Interiors Emulsion Paint",
+      "row_count": 13283,
+      "shard": "products/910030.json"
+    },
+    {
+      "product_code": "910050",
+      "product_name": "Prime I50 Interiors Premium Emulsion",
+      "row_count": 12524,
+      "shard": "products/910050.json"
+    },
+    {
+      "product_code": "916030",
+      "product_name": "Prime E30 Exteriors Emulsion Paint",
+      "row_count": 13019,
+      "shard": "products/916030.json"
+    },
+    {
+      "product_code": "916050",
+      "product_name": "Prime E50 Exteriors Premium Emulsion",
+      "row_count": 14743,
+      "shard": "products/916050.json"
+    },
+    {
+      "product_code": "916070",
+      "product_name": "Prime E70 Exteriors Luxury Emulsion",
+      "row_count": 14186,
+      "shard": "products/916070.json"
+    },
+    {
+      "product_code": "916090",
+      "product_name": "Prime E90 Exteriors Ultra Luxury Emulsion",
+      "row_count": 13966,
+      "shard": "products/916090.json"
+    },
+    {
+      "product_code": "917051",
+      "product_name": "Prime EX50",
+      "row_count": 8811,
+      "shard": "products/917051.json"
+    },
+    {
+      "product_code": "917052",
+      "product_name": "Prime EV50",
+      "row_count": 9137,
+      "shard": "products/917052.json"
+    },
+    {
+      "product_code": "924005",
+      "product_name": "Allwood Pro PU Matt",
+      "row_count": 8812,
+      "shard": "products/924005.json"
+    },
+    {
+      "product_code": "924006",
+      "product_name": "Allwood Pro PU Gloss",
+      "row_count": 8819,
+      "shard": "products/924006.json"
+    },
+    {
+      "product_code": "924015",
+      "product_name": "Allwood Pro PU Smart Matt",
+      "row_count": 8863,
+      "shard": "products/924015.json"
+    },
+    {
+      "product_code": "924017",
+      "product_name": "Allwood Pro PU Smart Gloss",
+      "row_count": 8819,
+      "shard": "products/924017.json"
+    },
+    {
+      "product_code": "931001",
+      "product_name": "One True Look",
+      "row_count": 14753,
+      "shard": "products/931001.json"
+    },
+    {
+      "product_code": "931002",
+      "product_name": "One True Flex",
+      "row_count": 14186,
+      "shard": "products/931002.json"
+    },
+    {
+      "product_code": "931003",
+      "product_name": "One True Life",
+      "row_count": 14584,
+      "shard": "products/931003.json"
+    },
+    {
+      "product_code": "931004",
+      "product_name": "One True Vision",
+      "row_count": 13529,
+      "shard": "products/931004.json"
+    },
+    {
+      "product_code": "931005",
+      "product_name": "One Inspire Clear Coat Shine",
+      "row_count": 112,
+      "shard": "products/931005.json"
+    },
+    {
+      "product_code": "932002",
+      "product_name": "Calista Neo Star",
+      "row_count": 15480,
+      "shard": "products/932002.json"
+    },
+    {
+      "product_code": "932003",
+      "product_name": "Calista Neo Star Shine",
+      "row_count": 15294,
+      "shard": "products/932003.json"
+    },
+    {
+      "product_code": "932004",
+      "product_name": "Calista Neo Floor",
+      "row_count": 109,
+      "shard": "products/932004.json"
+    },
+    {
+      "product_code": "932005",
+      "product_name": "Calista Neo Tile",
+      "row_count": 97,
+      "shard": "products/932005.json"
+    },
+    {
+      "product_code": "932007",
+      "product_name": "Calista Neo King",
+      "row_count": 9073,
+      "shard": "products/932007.json"
+    },
+    {
+      "product_code": "932008",
+      "product_name": "Calista Alpha Neo Star",
+      "row_count": 15237,
+      "shard": "products/932008.json"
+    },
+    {
+      "product_code": "932009",
+      "product_name": "Calista Alpha Neo Star Shine",
+      "row_count": 15294,
+      "shard": "products/932009.json"
+    },
+    {
+      "product_code": "933020",
+      "product_name": "Style Power Bright",
+      "row_count": 15289,
+      "shard": "products/933020.json"
+    },
+    {
+      "product_code": "933021",
+      "product_name": "Style Power Fit",
+      "row_count": 8881,
+      "shard": "products/933021.json"
+    },
+    {
+      "product_code": "933022",
+      "product_name": "Style Power Bright Shine",
+      "row_count": 11177,
+      "shard": "products/933022.json"
+    },
+    {
+      "product_code": "933023",
+      "product_name": "Style Alpha Power Bright",
+      "row_count": 15174,
+      "shard": "products/933023.json"
+    },
+    {
+      "product_code": "940001",
+      "product_name": "One Dream Effects",
+      "row_count": 373,
+      "shard": "products/940001.json"
+    },
+    {
+      "product_code": "940002",
+      "product_name": "One Dream Effects Metallic",
+      "row_count": 74,
+      "shard": "products/940002.json"
+    },
+    {
+      "product_code": "940003",
+      "product_name": "One Dream Marble",
+      "row_count": 249,
+      "shard": "products/940003.json"
+    },
+    {
+      "product_code": "940004",
+      "product_name": "One Dream Texture",
+      "row_count": 143,
+      "shard": "products/940004.json"
+    },
+    {
+      "product_code": "940005",
+      "product_name": "One Dream Duracoat",
+      "row_count": 330,
+      "shard": "products/940005.json"
+    },
+    {
+      "product_code": "940101",
+      "product_name": "One Timeless Stone",
+      "row_count": 67,
+      "shard": "products/940101.json"
+    },
+    {
+      "product_code": "940102",
+      "product_name": "One Timeless Natura",
+      "row_count": 26,
+      "shard": "products/940102.json"
+    },
+    {
+      "product_code": "940103",
+      "product_name": "One Timeless Clay",
+      "row_count": 49,
+      "shard": "products/940103.json"
+    },
+    {
+      "product_code": "940104",
+      "product_name": "One Timeless Marmarino",
+      "row_count": 58,
+      "shard": "products/940104.json"
+    },
+    {
+      "product_code": "940105",
+      "product_name": "One Timeless Marmarino Met",
+      "row_count": 59,
+      "shard": "products/940105.json"
+    },
+    {
+      "product_code": "941001",
+      "product_name": "One Pure Elegance",
+      "row_count": 15230,
+      "shard": "products/941001.json"
+    },
+    {
+      "product_code": "941002",
+      "product_name": "One Pure Elegance Shine",
+      "row_count": 14950,
+      "shard": "products/941002.json"
+    },
+    {
+      "product_code": "941003",
+      "product_name": "One Pure Elegance Matte",
+      "row_count": 14420,
+      "shard": "products/941003.json"
+    },
+    {
+      "product_code": "941004",
+      "product_name": "One Pure Legend",
+      "row_count": 15240,
+      "shard": "products/941004.json"
+    },
+    {
+      "product_code": "941014",
+      "product_name": "One Pure Elegance Soft",
+      "row_count": 15229,
+      "shard": "products/941014.json"
+    },
+    {
+      "product_code": "942001",
+      "product_name": "Calista Ever Stay",
+      "row_count": 14811,
+      "shard": "products/942001.json"
+    },
+    {
+      "product_code": "942002",
+      "product_name": "Calista Ever Wash",
+      "row_count": 14286,
+      "shard": "products/942002.json"
+    },
+    {
+      "product_code": "942003",
+      "product_name": "Calista Ever wash Shine",
+      "row_count": 13950,
+      "shard": "products/942003.json"
+    },
+    {
+      "product_code": "942004",
+      "product_name": "Calista Ever Clear Matte",
+      "row_count": 15520,
+      "shard": "products/942004.json"
+    },
+    {
+      "product_code": "942005",
+      "product_name": "Calista Ever Clear",
+      "row_count": 15582,
+      "shard": "products/942005.json"
+    },
+    {
+      "product_code": "942013",
+      "product_name": "Calista Alpha Ever Wash",
+      "row_count": 14286,
+      "shard": "products/942013.json"
+    },
+    {
+      "product_code": "943010",
+      "product_name": "Style Super Bright",
+      "row_count": 10665,
+      "shard": "products/943010.json"
+    },
+    {
+      "product_code": "943011",
+      "product_name": "Style Super Smooth",
+      "row_count": 10324,
+      "shard": "products/943011.json"
+    },
+    {
+      "product_code": "943100",
+      "product_name": "Style Color Fresh",
+      "row_count": 13166,
+      "shard": "products/943100.json"
+    },
+    {
+      "product_code": "943200",
+      "product_name": "Style Color Smart",
+      "row_count": 14958,
+      "shard": "products/943200.json"
+    },
+    {
+      "product_code": "943201",
+      "product_name": "Style Color Smart Shine",
+      "row_count": 13423,
+      "shard": "products/943201.json"
+    },
+    {
+      "product_code": "943202",
+      "product_name": "Style Alpha Color Smart",
+      "row_count": 14958,
+      "shard": "products/943202.json"
+    },
+    {
+      "product_code": "950004",
+      "product_name": "Allwood Italian PU Matte 1L",
+      "row_count": 5636,
+      "shard": "products/950004.json"
+    },
+    {
+      "product_code": "950005",
+      "product_name": "Allwood Italian PU Matte",
+      "row_count": 5629,
+      "shard": "products/950005.json"
+    },
+    {
+      "product_code": "950007",
+      "product_name": "Allwood Italian PU Gloss 1L",
+      "row_count": 5578,
+      "shard": "products/950007.json"
+    },
+    {
+      "product_code": "950008",
+      "product_name": "Allwood Italian PU Gloss",
+      "row_count": 4644,
+      "shard": "products/950008.json"
+    },
+    {
+      "product_code": "950018",
+      "product_name": "Allwood PU Color Interior Satin",
+      "row_count": 8983,
+      "shard": "products/950018.json"
+    },
+    {
+      "product_code": "950019",
+      "product_name": "Allwood PU Color Interior Gloss",
+      "row_count": 8869,
+      "shard": "products/950019.json"
+    },
+    {
+      "product_code": "950020",
+      "product_name": "Allwood PU Color Exterior Gloss",
+      "row_count": 8869,
+      "shard": "products/950020.json"
+    },
+    {
+      "product_code": "950021",
+      "product_name": "Allwood PU Color Metallic",
+      "row_count": 117,
+      "shard": "products/950021.json"
+    },
+    {
+      "product_code": "950031",
+      "product_name": "Allwood Italian PU Matte 1L*",
+      "row_count": 8938,
+      "shard": "products/950031.json"
+    },
+    {
+      "product_code": "950032",
+      "product_name": "Allwood Italian PU Matt*",
+      "row_count": 8938,
+      "shard": "products/950032.json"
+    },
+    {
+      "product_code": "950034",
+      "product_name": "Allwood Italian PU Gloss 1L*",
+      "row_count": 8803,
+      "shard": "products/950034.json"
+    },
+    {
+      "product_code": "950035",
+      "product_name": "Allwood Italian PU Gloss*",
+      "row_count": 8803,
+      "shard": "products/950035.json"
+    },
+    {
+      "product_code": "950037",
+      "product_name": "Allwood Italian PU Semi Matt 1L",
+      "row_count": 3985,
+      "shard": "products/950037.json"
+    },
+    {
+      "product_code": "950038",
+      "product_name": "Allwood Italian PU Semi Matt",
+      "row_count": 3985,
+      "shard": "products/950038.json"
+    },
+    {
+      "product_code": "961001",
+      "product_name": "Calista Sparkle Gloss",
+      "row_count": 14470,
+      "shard": "products/961001.json"
+    },
+    {
+      "product_code": "961002",
+      "product_name": "Calista Sparkle Satin",
+      "row_count": 14573,
+      "shard": "products/961002.json"
+    },
+    {
+      "product_code": "961005",
+      "product_name": "Calista Lustre Finish",
+      "row_count": 9731,
+      "shard": "products/961005.json"
+    },
+    {
+      "product_code": "961009",
+      "product_name": "Calista Sparkle PU",
+      "row_count": 1237,
+      "shard": "products/961009.json"
+    },
+    {
+      "product_code": "962001",
+      "product_name": "Style Cover Max",
+      "row_count": 1208,
+      "shard": "products/962001.json"
+    }
+  ]
+}
